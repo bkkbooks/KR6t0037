@@ -1,0 +1,154 @@
+canonical_identifier: bkk:krp/KR6t0037/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0037/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0037_001-T.yaml, hash: 'sha256:5439275e774c8954286a414f2b6e239f40d32e58f0f3ff8ccede09d1c70fa8b4'}
+  - {seq: 2, filename: KR6t0037_002-T.yaml, hash: 'sha256:2ef65fdfee6b5b01e5ef952e8ddaba6196426aef1e72b46705dc8e40ea7d1c46'}
+  - {seq: 3, filename: KR6t0037_003-T.yaml, hash: 'sha256:d9e3bf030ee9618bf268ee917108d3bb310a2c8d2d6a0c4d65a00725977b1cd5'}
+  - {seq: 4, filename: KR6t0037_004-T.yaml, hash: 'sha256:d7de993751c675645b7357ee8b4081cde40943f5ca8d89e6c8a2001c2a3c0551'}
+  - {seq: 5, filename: KR6t0037_005-T.yaml, hash: 'sha256:50dab9c67dd4fc51c6fc5c359b64d46f3c4c96e22d3dfdeaceabbbd9074223f7'}
+  - {seq: 6, filename: KR6t0037_006-T.yaml, hash: 'sha256:5d41f792ab38a519f873fb1e433feb3254c030abd51826a076554c9668eb4015'}
+  - {seq: 7, filename: KR6t0037_007-T.yaml, hash: 'sha256:63c6ac6876a2735cc609f9302a37254264772c566366f9ca7e43d372c81f908a'}
+  - {seq: 8, filename: KR6t0037_008-T.yaml, hash: 'sha256:66cff1e50321a6ff1951dc9d575944360f1d3f8586075036c9622a1cabf7296a'}
+  - {seq: 9, filename: KR6t0037_009-T.yaml, hash: 'sha256:ea164589df3af5c6ae81e2fa1917711f4a1214817c61c7b7b1ac69022d3603f7'}
+  - {seq: 10, filename: KR6t0037_010-T.yaml, hash: 'sha256:0292f3372fb5fd77097ea47aed410258e104aa1ca340dc49d0bff0150fb008f6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0037_001-T.markers.yaml, hash: 'sha256:96fa00d593984a9b223ec5069fb1aab2a32ccb6042e206d6585c4c82646e9360'}
+  - {seq: 2, role: markers, filename: assets/KR6t0037_002-T.markers.yaml, hash: 'sha256:6ebf4a9a8fb6648ff2575ae897dff4613c790a8a811e919e985d15d5c8c10005'}
+  - {seq: 3, role: markers, filename: assets/KR6t0037_003-T.markers.yaml, hash: 'sha256:24707c1fbac06a97b6652580bbf131ca07b48d469359639a00ab61d07d4596ac'}
+  - {seq: 4, role: markers, filename: assets/KR6t0037_004-T.markers.yaml, hash: 'sha256:1b6c1af09dfd68c6494f4509bc80d4943b38f6718263465cab064e7f3c880e97'}
+  - {seq: 5, role: markers, filename: assets/KR6t0037_005-T.markers.yaml, hash: 'sha256:f98fde5fefe30580cb47f3b86c9bb0063a6568c436f69e5c177b3433341fd96d'}
+  - {seq: 6, role: markers, filename: assets/KR6t0037_006-T.markers.yaml, hash: 'sha256:6b89d77d85205653851376a536e2a8d4545d6cba31a886c5c0e8c19ed8d8f735'}
+  - {seq: 7, role: markers, filename: assets/KR6t0037_007-T.markers.yaml, hash: 'sha256:d76a416785b65e0b766d44d255cecabcd34dee1ef4cf4fd5c80c78042a3f85a1'}
+  - {seq: 8, role: markers, filename: assets/KR6t0037_008-T.markers.yaml, hash: 'sha256:39f6aa9d6dba12ee4e513cc3d17ff9b8399f58c5708cf1f5a0dc024d848bf0b8'}
+  - {seq: 9, role: markers, filename: assets/KR6t0037_009-T.markers.yaml, hash: 'sha256:17bbf09619fedf7f6ff7cd3ae53ca5999644409ddf911118c5be3c9fca5d3b04'}
+  - {seq: 10, role: markers, filename: assets/KR6t0037_010-T.markers.yaml, hash: 'sha256:1a5ab1b2a3f04c8357c2ef8bae9bb824d5955d272b6c78c9515f88cdc9ab8107'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5903
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 10821
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15287
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 13108
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6554
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8445
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11002
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8957
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8269
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11611
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6t0037_T_010-0066a14.h.10
+    span:
+    - body
+    - 0
+    - 11611
+  label: 華嚴五教章深意鈔卷第十
+  type: section
+  level: 2
+metadata:
+  title: 華嚴五教章深意鈔
+  identifiers:
+    krp: KR6t0037
+    canon: T
+    vol: '73'
+    'no': '2341'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0037.xml
+  edition:
+    short: T
+hash: sha256:233b252550b6fb8f08469cecd5b58819c59f346a7257fd46c470b2bfef941438
